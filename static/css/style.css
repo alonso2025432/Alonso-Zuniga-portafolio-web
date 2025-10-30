@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Estilo general del body */
+body {
+    background-color: #0f1624;
+    color: #e0e6ed;
+}
+
+/* Barra de navegación */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: linear-gradient(90deg, #0a2342, #0f52ba, #187bcd);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    z-index: 1000;
+}
+
+/* Logo */
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #00e0ff;
+    letter-spacing: 1px;
+}
+
+/* Enlaces */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #e0e6ed;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+/* Efecto hover futurista */
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background-color: #00e0ff;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #00e0ff;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 10px 20px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+}
+
+.col_l {
+    display: flex;
+    width: 50%;
+}
+.col_r{
+    display: flex;
+    width: 50%;
+}
+.main_container{
+    display: flex;
+    margin-top: 150px;
+    width: 80%;
+    align-self: center;
+    justify-self: center;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 600px;
+    background: rgba(15, 30, 60, 0.7);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0, 224, 255, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #00e0ff;
+    text-shadow: 0 0 10px #00e0ff;
+    letter-spacing: 1px;
+}
+
+/* Etiquetas de habilidades */
+.label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 8px;
+    color: #a8dfff;
+}
+
+/* Barra base */
+.barra {
+    width: 100%;
+    height: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    box-shadow: inset 0 0 10px rgba(0, 224, 255, 0.2);
+}
+
+/* Progreso */
+.progreso {
+    height: 100%;
+    background: linear-gradient(90deg, #0077ff, #00e0ff);
+    text-align: right;
+    padding-right: 10px;
+    color: white;
+    font-size: 0.9rem;
+    line-height: 20px;
+    border-radius: 10px 0 0 10px;
+    box-shadow: 0 0 15px rgba(0, 224, 255, 0.6);
+    transition: width 1s ease-in-out;
+}
+
+/* Efecto de animación */
+.progreso:hover {
+    box-shadow: 0 0 25px rgba(0, 224, 255, 0.9);
+    transform: scale(1.02);
+}
+
+/* Animación al cargar */
+@keyframes llenar {
+    from {
+        width: 0;
+    }
+}
+
+.progreso {
+    animation: llenar 1.5s ease forwards;
+}

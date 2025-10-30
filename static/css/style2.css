@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Fondo con estilo tecnológico azulado */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top left, #0a2342, #0f52ba, #0b3d91);
+    color: #e0e6ed;
+    overflow: hidden;
+}
+
+/* Contenedor centrado */
+.contenedor {
+    text-align: center;
+    animation: fadeIn 1.5s ease;
+}
+
+/* Texto principal */
+h1 {
+    font-size: 3rem;
+    letter-spacing: 2px;
+    color: #00e0ff;
+    text-shadow: 0 0 10px #00e0ff, 0 0 20px #00aaff;
+    margin-bottom: 30px;
+}
+
+/* Botón futurista */
+.btn-ingresar {
+    background: linear-gradient(90deg, #0077ff, #00e0ff);
+    border: none;
+    color: white;
+    padding: 12px 40px;
+    font-size: 1.1rem;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(0, 224, 255, 0.5);
+    transition: all 0.3s ease;
+}
+
+.btn-ingresar:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(0, 224, 255, 0.9);
+}
+
+/* Animación de entrada */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Efecto de resplandor animado en el fondo */
+body::before {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(0,224,255,0.15) 10%, transparent 60%);
+    animation: pulse 6s infinite ease-in-out;
+    top: -50%;
+    left: -50%;
+    z-index: -1;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.6;
+    }
+    50% {
+        transform: scale(1.1);
+        opacity: 0.9;
+    }
+}
