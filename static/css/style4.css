@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Estilo general del body */
+body {
+    background-color: #0f1624;
+    color: #e0e6ed;
+}
+
+/* Barra de navegación */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: linear-gradient(90deg, #0a2342, #0f52ba, #187bcd);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    z-index: 1000;
+}
+
+/* Logo */
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #00e0ff;
+    letter-spacing: 1px;
+}
+
+/* Enlaces */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #e0e6ed;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+/* Efecto hover futurista */
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background-color: #00e0ff;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #00e0ff;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 10px 20px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+}
+
+.titulo {
+    font-size: 2rem;
+    color: #00e0ff;
+    text-shadow: 0 0 10px #00e0ff;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+/* Contenedor de las tarjetas */
+.contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+}
+
+/* Tarjeta individual */
+.tarjeta {
+    background: rgba(15, 30, 60, 0.7);
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 224, 255, 0.2);
+    overflow: hidden;
+    width: 400px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Imagen */
+.tarjeta img {
+    width: 100%;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    border-bottom: 2px solid #00e0ff;
+}
+
+/* Hover en imagen y tarjeta */
+.tarjeta:hover img {
+    transform: scale(1.05);
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px rgba(0, 224, 255, 0.5);
+}
+
+/* Descripción */
+.tarjeta p {
+    padding: 20px;
+    color: #cfe9ff;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}

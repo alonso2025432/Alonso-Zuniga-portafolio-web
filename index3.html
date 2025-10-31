@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portafolio web</title>
+    <link rel="stylesheet" href="static/css/style4.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Mi Sitio</div>
+        <ul class="nav-links">
+            <li><a href="#acerca" onclick="pagina_acerca()">Acerca de mí</a></li>
+            <li><a href="#que-hago" onclick="pagina_que_hjago()">¿Qué es lo que hago?</a></li>
+            <li><a href="#portafolio">Mi portafolio</a></li>
+            <li><a href="#contacto">Cómo contactarme</a></li>
+        </ul>
+    </nav>
+    <h1 class="titulo">Mis Proyectos en GitHub</h1>
+
+    <div class="contenedor">
+
+        <div class="tarjeta">
+            <img src="static/img/cronodosis.png" 
+            alt="Proyecto CronoDosis" 
+            onclick="irCronoDosis()">
+            <p><strong>CronoDosis:</strong> Aplicación web para el control inteligente de dosis médicas. Permite registrar, programar y visualizar recordatorios de medicamentos de manera eficiente.</p>
+        </div>
+
+        <div class="tarjeta">
+            <img src="static/img/des. web.png" 
+            alt="Desarrollo de Aplicaciones Web" 
+            onclick="irDesarrolloWeb()">
+            <p><strong>Desarrollo de Aplicaciones Web:</strong> Repositorio dedicado al aprendizaje y práctica del desarrollo web moderno, con HTML, CSS, JavaScript y frameworks.</p>
+        </div>
+
+    </div>
+    <script src="static/js/script.js"></script>
+</body>
+</html>

@@ -2,7 +2,6 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-<<<<<<< HEAD
     font-family: "Poppins", sans-serif;
 }
 
@@ -167,8 +166,7 @@ h1 {
 .progreso {
     animation: llenar 1.5s ease forwards;
 }
-=======
-}
+
 
 body {
     height: 100vh;
@@ -206,4 +204,3 @@ button:hover {
     color: #fff;
     transform: scale(1.05);
 }
->>>>>>> c9906e8641e371595591ad169ed3d0ba4efd1200

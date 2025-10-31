@@ -81,3 +81,31 @@ body {
         align-items: center;
     }
 }
+
+.col_l{
+    display: flex;
+    flex: 3;
+}
+.col_r{
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    
+}
+.row{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #0f52ba;
+    border-radius: 10px;
+    margin-top: 30px;
+    padding: 10px;
+    img{
+        height: 100px;
+        width: 100px;
+    }
+}
+.main_container{
+    display: flex;
+    margin-top: 100px;
+}
